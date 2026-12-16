@@ -1,0 +1,247 @@
+:root {
+  --obsidian: #06080e;
+  --obsidian-card: #101624;
+  --obsidian-border: rgba(252, 231, 162, 0.18);
+  --gold-bright: #fce7a2;
+  --gold-mid: #d6a44e;
+  --gold-deep: #6b4007;
+  --ivory: #f4efe6;
+  --muted: #b3b9c8;
+  --crimson: #c81d2e;
+  --crimson-soft: rgba(200, 29, 46, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top right, rgba(200, 29, 46, 0.14), transparent 42%),
+    radial-gradient(circle at top left, rgba(214, 164, 78, 0.12), transparent 45%),
+    var(--obsidian);
+  color: var(--ivory);
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.68;
+}
+
+a {
+  color: var(--gold-bright);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 20px 64px;
+}
+
+header.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--obsidian-border);
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-lockup img {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  border: 1px solid var(--obsidian-border);
+  background: #0c101a;
+}
+
+.brand-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--gold-bright);
+}
+
+.brand-sub {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+nav.top-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.94rem;
+}
+
+nav.top-nav a {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  color: var(--ivory);
+}
+
+nav.top-nav a.active,
+nav.top-nav a:hover {
+  border-color: var(--obsidian-border);
+  background: rgba(252, 231, 162, 0.08);
+  color: var(--gold-bright);
+  text-decoration: none;
+}
+
+.hero {
+  background: linear-gradient(145deg, rgba(28, 40, 64, 0.55), rgba(10, 14, 24, 0.92));
+  border: 1px solid var(--obsidian-border);
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--crimson-soft);
+  border: 1px solid rgba(255, 140, 148, 0.35);
+  color: #ffb8be;
+  margin-bottom: 12px;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 1.85rem;
+  line-height: 1.25;
+  color: var(--ivory);
+}
+
+h2 {
+  margin: 26px 0 10px;
+  font-size: 1.2rem;
+  color: var(--gold-bright);
+}
+
+p.lead {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.94rem;
+  border: 1px solid var(--obsidian-border);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #b8842a, #fce7a2);
+  color: #161005;
+  border-color: transparent;
+}
+
+.btn-primary:hover {
+  text-decoration: none;
+  filter: brightness(1.04);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ivory);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.08);
+  text-decoration: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.card {
+  background: var(--obsidian-card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  color: var(--gold-bright);
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.doc-card {
+  background: var(--obsidian-card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 26px 28px;
+}
+
+.doc-card ul {
+  padding-left: 20px;
+  color: var(--ivory);
+}
+
+.doc-card li {
+  margin-bottom: 8px;
+}
+
+.meta-date {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+footer.site-footer {
+  margin-top: 38px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px;
+}
